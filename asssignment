@@ -1,0 +1,46 @@
+#question1
+num1: int
+
+num1 = int(input("Enter your data here: "))
+
+product = num1 * 2
+
+print("The product is:", product)
+
+#question2 
+num1 = float(input("Enter the first number: "))
+num2 = float(input("Enter the second number: "))
+num3 = float(input("Enter the third number: "))
+
+sum_of_numbers = num1 + num2 + num3
+
+average = sum_of_numbers / 3
+
+print(f"\nThe three numbers you entered are: {num1}, {num2}, {num3}")
+print(f"The sum of the numbers is: {sum_of_numbers}")
+print(f"The average of the numbers is: {average:.2f}") 
+
+#question3
+num1 = int(input("Enter the first integer (num1): "))
+num2 = int(input("Enter the second integer (num2): "))
+
+division_result = num1 / num2
+remainder = num1 % num2
+
+div_mod = (division_result, remainder)
+
+print(f"\nDivision result (num1/num2): {division_result}")
+print(f"Remainder (num1%num2): {remainder}")
+print(f"div-mod (division result and remainder): {div_mod}")
+
+#question4
+num1 = int(input("Enter the first integer: "))
+num2 = int(input("Enter the second integer: "))
+num3 = int(input("Enter the third integer: "))
+
+sum_result = num1 + num2 + num3
+
+product_result = num1 * num2 * num3
+
+print("results:", sum_result)
+print("results:" + str(product_result))
