@@ -1,0 +1,35 @@
+num = int(input("enter a number: "))
+if (num == 0):
+    print("num is zero")
+elif(num > 0):
+    print("num is positive")
+else:
+    print("num is negative")
+
+
+num1 = int(input("enter first number: "))
+num2 = int(input("enter second number: "))
+num3 = int(input("enter third number: "))
+if(num1 > num2 and num2 > num3):
+    print("num1 is the largest")
+    print("num3 is the smallest")
+elif(num2 > num1 and num2 > num3):
+    print("num2 is the largest")
+    print("num3 is the smallest")
+else:
+    print("num3 is the largest")
+    print("num1 is the smallest")
+
+num_tosses = int(input("enter the numbers of times to toss the coin: "))
+heads_count = 0
+tails_count = 0
+tosses_done = 0
+while(tosses_done < num_tosses):
+   if("outcome = 0"):
+       print("head_count += 1")
+   else:
+       print("tail_count += 1")
+       tosses_done = 1
+       print("if heads appeared{head_count}times.")
+       print("if tails appeared{tail_count}timess")
+       

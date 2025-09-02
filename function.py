@@ -22,9 +22,11 @@ print(arithmetic(47,33,18,15,12))
 
 
 
-#num = float(input("Enter first number:  "))
-#opreation = ("Enter opt(+,-,*,/): ")
-#num2 = float(input("Enter second number: "))
+num = float(input("Enter first number:  "))
+operation = ("Enter opt(+,-,*,/): ")
+num2 = float(input("Enter second number: "))
+print(2*2)
+
 
 def add (a,b):
     return a+b
@@ -68,4 +70,7 @@ def greet():
 greet = lambda :"hello"
 #print(greet())
 
-
+def add (a,b,):
+    return a + b
+print (add(5,5))   
+    

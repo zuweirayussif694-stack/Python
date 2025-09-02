@@ -7,4 +7,5 @@ assignment4 = float(input("Enter assignment4: "))
 assignment5 = float(input("Enter assignment5: "))
 total = (assignment1 + assignment2 + assignment3 + assignment4 + assignment5)
 average = (assignment1 + assignment2 + assignment3 + assignment4 + assignment5)/5
-
+print(f"the sum of the numbers is:{total}")
+print(f"the average of the numbers is:{average}")

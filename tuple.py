@@ -4,7 +4,7 @@ list[0]
 print(list[0])
 
 list = ("Ama","Kofi","Abena","Afia")
-list[0]
+print(list[0])
 
 #dictionary
 #key:value
